@@ -45,14 +45,18 @@ tgad-fce/
     └── 83-laboratorio-metodos-cuantitativos/
 ```
 
-Dentro de cada materia, el material va por unidad o por clase:
+Dentro de cada materia, el material está separado por tipo:
 
 ```
-unidad-XX-tema/
-├── teoria.pdf
-├── practica.pdf
-└── practica-resuelta.pdf     → resoluciones propias (pueden tener errores)
+XX-materia/
+├── README.md        → temas, tabla de material y notas
+├── cronograma/      → cronograma de cursada por cuatrimestre (cronograma-1c-2026.pdf)
+├── teoria/          → apuntes teóricos de la cátedra (unidad-XX-tema.pdf)
+├── practica/        → guías de ejercicios (practica-XX-tema.pdf)
+└── examenes/        → parciales y finales de cursadas anteriores
 ```
+
+Los nombres de archivo llevan el número de unidad o clase, así se encuentra todo por tema.
 
 Cada materia tiene su propio `README.md` con los temas, el orden sugerido de estudio y notas útiles (erratas, consejos para los parciales).
 

@@ -21,12 +21,24 @@
 | 8 | Regresión y correlación lineal |
 | 9 | Números índice |
 
+## Cronograma
+
+| Cuatrimestre | Archivo |
+|---|---|
+| _completar_ | |
+
 ## Material
 
-| Unidad | Teoría | Práctica | Resuelta |
-|:---:|:---:|:---:|:---:|
-| 8 · Regresión lineal | [teoria.pdf](unidad-08-regresion/teoria.pdf) | [practica.pdf](unidad-08-regresion/practica.pdf) | _pendiente_ |
-| _completar_ | | | |
+| Unidad | Teoría | Práctica |
+|:---:|:---:|:---:|
+| 8 · Regresión lineal | [unidad-08-regresion.pdf](teoria/unidad-08-regresion.pdf) | [practica-08-regresion.pdf](practica/practica-08-regresion.pdf) |
+| _completar_ | | |
+
+### Exámenes
+
+| Examen | Archivo |
+|---|---|
+| _completar_ | |
 
 ### Material oficial de la cátedra con Python
 
