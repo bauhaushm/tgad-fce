@@ -25,7 +25,48 @@
 
 | Cuatrimestre | Archivo |
 |---|---|
-| _completar_ | |
+| 2° cuatrimestre 2026 | [cronograma-2c-2026.xlsx](cronograma/cronograma-2c-2026.xlsx) |
+
+<details>
+<summary><b>Ver cronograma 2° cuatrimestre 2026</b> (clases lunes y jueves)</summary>
+
+| Fecha | Contenido y actividades |
+|---|---|
+| Jueves 13/08 | Unidad 5: Estadística Descriptiva |
+| Lunes 17/08 | FERIADO |
+| Jueves 20/08 | Práctica 5 |
+| Lunes 24/08 | Unidad 1: Probabilidad |
+| Jueves 27/08 | Prácticas 5, 1 |
+| Lunes 31/08 | Unidad 2: Distribuciones Discretas |
+| Jueves 03/09 | Prácticas 1 y 2 |
+| Lunes 07/09 | Unidad 3: Variable aleatoria Continua |
+| Jueves 10/09 | Prácticas 2 y 3 |
+| Lunes 14/09 | Unidad 4: Variable aleatoria bidimensional Discreta |
+| Jueves 17/09 | Prácticas 3 y 4 |
+| Lunes 21/09 | Asueto |
+| Jueves 24/09 | Repaso 1er parcial |
+| Lunes 28/09 | **1er. Examen Parcial: Unidades 1 a 5 inclusive** |
+| Jueves 01/10 | Resolución del 1er. Examen Parcial |
+| Lunes 05/10 | Unidad 6: Distribuciones muestrales e Intervalos de Confianza |
+| Jueves 08/10 | Práctica 6: Distribuciones muestrales |
+| Lunes 12/10 | FERIADO |
+| Jueves 15/10 | Práctica 6: Intervalos de Confianza |
+| Lunes 19/10 | Unidad 7: Test de hipótesis |
+| Jueves 22/10 | Práctica 7 |
+| Lunes 26/10 | Unidad 8: Regresión Lineal Simple |
+| Jueves 29/10 | Prácticas 7 y 8 |
+| Lunes 02/11 | Unidad 9: Números Índice. |
+| Jueves 05/11 | Prácticas 8 y 9 |
+| Lunes 09/11 | FERIADO |
+| Lunes 16/11 | Clase de Repaso 2do. Examen Parcial |
+| Jueves 19/11 | **2do. Examen Parcial: Unidades 6 a 8 inclusive** |
+| Lunes 23/11 | FERIADO |
+| Lunes 30/11 | Consultas para Examen Recuperatorio |
+| Miércoles 02/12 | **Examen Recuperatorio** |
+| Lunes 07/12 | Consultas para Examen Final |
+| Jueves 10/12 | **Examen Final** |
+
+</details>
 
 ## Clases y prácticas
 
@@ -65,7 +106,16 @@ Se abren directo en Google Colab con el botón *Open in Colab* de cada notebook.
 
 ## Parciales
 
-- **2° parcial:** unidades 6 a 8. _Completar fecha y formato._
+Según el cronograma del 2° cuatrimestre 2026:
+
+| Instancia | Fecha | Temas |
+|---|---|---|
+| 1° parcial | 28/09 | Unidades 1 a 5 |
+| 2° parcial | 19/11 | Unidades 6 a 8 |
+| Recuperatorio | 02/12 | — |
+| Final | 10/12 | — |
+
+> La unidad 9 (Números índice) no entra en los parciales de cursada.
 
 ## Notas y erratas
 
