@@ -27,12 +27,19 @@
 |---|---|
 | _completar_ | |
 
-## Material
+## Clases y prácticas
 
-| Unidad | Teoría | Práctica |
+| Unidad | Clase | Práctica |
 |:---:|:---:|:---:|
-| 8 · Regresión lineal | [unidad-08-regresion.pdf](teoria/unidad-08-regresion.pdf) | [practica-08-regresion.pdf](practica/practica-08-regresion.pdf) |
-| _completar_ | | |
+| 1 · Probabilidad | [unidad-01-probabilidad.pdf](clases/unidad-01-probabilidad.pdf) |  |
+| 2 · Variables aleatorias discretas | [unidad-02-va-discretas.pdf](clases/unidad-02-va-discretas.pdf) |  |
+| 3 · Variables aleatorias continuas | [unidad-03-va-continuas.pdf](clases/unidad-03-va-continuas.pdf) |  |
+| 4 · Variables aleatorias bidimensionales | [unidad-04-va-bidimensionales.pdf](clases/unidad-04-va-bidimensionales.pdf) |  |
+| 5 · Estadística descriptiva | [unidad-05-estadistica-descriptiva.pdf](clases/unidad-05-estadistica-descriptiva.pdf) |  |
+| 6 · Muestreo e intervalos de confianza | [unidad-06-muestreo-intervalos-confianza.pdf](clases/unidad-06-muestreo-intervalos-confianza.pdf) |  |
+| 7 · Test de hipótesis | [unidad-07-test-hipotesis.pdf](clases/unidad-07-test-hipotesis.pdf) |  |
+| 8 · Regresión lineal | [unidad-08-regresion.pdf](clases/unidad-08-regresion.pdf) | [practica-08-regresion.pdf](practica/practica-08-regresion.pdf) |
+| 9 · Números índice | [unidad-09-numeros-indice.pdf](clases/unidad-09-numeros-indice.pdf) |  |
 
 ### Exámenes
 
