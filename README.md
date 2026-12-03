@@ -2,9 +2,9 @@
 
 Repositorio **no oficial** con el material de cursada de la **Tecnicatura Universitaria en Gestión y Análisis de Datos en Organizaciones** (TGAD), Facultad de Ciencias Económicas, Universidad de Buenos Aires.
 
-La idea es que sirva como **material de consulta para quienes cursen después**: teoría, prácticas, resoluciones y notas organizadas por materia.
+La idea es que sirva como **material de consulta para quienes cursen después**: clases, prácticas, resoluciones y notas organizadas por materia.
 
-> ⚠️ El material de teoría y práctica pertenece a sus respectivas cátedras y docentes. Se comparte solo con fines de estudio. Si sos docente de alguna de estas materias y preferís que algo no esté publicado, abrí un *issue* y lo saco.
+> ⚠️ El material de clases y prácticas pertenece a sus respectivas cátedras y docentes. Se comparte solo con fines de estudio. Si sos docente de alguna de estas materias y preferís que algo no esté publicado, abrí un *issue* y lo saco.
 
 ---
 
@@ -51,7 +51,7 @@ Dentro de cada materia, el material está separado por tipo:
 XX-materia/
 ├── README.md        → temas, tabla de material y notas
 ├── cronograma/      → cronograma de cursada por cuatrimestre (cronograma-1c-2026.pdf)
-├── teoria/          → apuntes teóricos de la cátedra (unidad-XX-tema.pdf)
+├── clases/          → material de clase de la cátedra (unidad-XX-tema.pdf)
 ├── practica/        → guías de ejercicios (practica-XX-tema.pdf)
 └── examenes/        → parciales y finales de cursadas anteriores
 ```
