@@ -31,21 +31,30 @@
 
 | Unidad | Clase | Práctica |
 |:---:|:---:|:---:|
-| 1 · Probabilidad | [unidad-01-probabilidad.pdf](clases/unidad-01-probabilidad.pdf) |  |
-| 2 · Variables aleatorias discretas | [unidad-02-va-discretas.pdf](clases/unidad-02-va-discretas.pdf) |  |
-| 3 · Variables aleatorias continuas | [unidad-03-va-continuas.pdf](clases/unidad-03-va-continuas.pdf) |  |
-| 4 · Variables aleatorias bidimensionales | [unidad-04-va-bidimensionales.pdf](clases/unidad-04-va-bidimensionales.pdf) |  |
-| 5 · Estadística descriptiva | [unidad-05-estadistica-descriptiva.pdf](clases/unidad-05-estadistica-descriptiva.pdf) |  |
-| 6 · Muestreo e intervalos de confianza | [unidad-06-muestreo-intervalos-confianza.pdf](clases/unidad-06-muestreo-intervalos-confianza.pdf) |  |
-| 7 · Test de hipótesis | [unidad-07-test-hipotesis.pdf](clases/unidad-07-test-hipotesis.pdf) |  |
+| 1 · Probabilidad | [unidad-01-probabilidad.pdf](clases/unidad-01-probabilidad.pdf) | [practica-01-probabilidad.pdf](practica/practica-01-probabilidad.pdf) |
+| 2 · Variables aleatorias discretas | [unidad-02-va-discretas.pdf](clases/unidad-02-va-discretas.pdf) | [practica-02-va-discretas.pdf](practica/practica-02-va-discretas.pdf) |
+| 3 · Variables aleatorias continuas | [unidad-03-va-continuas.pdf](clases/unidad-03-va-continuas.pdf) | [practica-03-va-continuas.pdf](practica/practica-03-va-continuas.pdf) |
+| 4 · Variables aleatorias bidimensionales | [unidad-04-va-bidimensionales.pdf](clases/unidad-04-va-bidimensionales.pdf) | [practica-04-va-bidimensionales.pdf](practica/practica-04-va-bidimensionales.pdf) |
+| 5 · Estadística descriptiva | [unidad-05-estadistica-descriptiva.pdf](clases/unidad-05-estadistica-descriptiva.pdf) | [practica-05-estadistica-descriptiva.pdf](practica/practica-05-estadistica-descriptiva.pdf) |
+| 6 · Muestreo e intervalos de confianza | [unidad-06-muestreo-intervalos-confianza.pdf](clases/unidad-06-muestreo-intervalos-confianza.pdf) | [practica-06-muestreo-intervalos-confianza.pdf](practica/practica-06-muestreo-intervalos-confianza.pdf) |
+| 7 · Test de hipótesis | [unidad-07-test-hipotesis.pdf](clases/unidad-07-test-hipotesis.pdf) | [practica-07-test-hipotesis.pdf](practica/practica-07-test-hipotesis.pdf) |
 | 8 · Regresión lineal | [unidad-08-regresion.pdf](clases/unidad-08-regresion.pdf) | [practica-08-regresion.pdf](practica/practica-08-regresion.pdf) |
-| 9 · Números índice | [unidad-09-numeros-indice.pdf](clases/unidad-09-numeros-indice.pdf) |  |
+| 9 · Números índice | [unidad-09-numeros-indice.pdf](clases/unidad-09-numeros-indice.pdf) | [practica-09-numeros-indice.pdf](practica/practica-09-numeros-indice.pdf) |
+
+### Ejercicios adicionales
+
+| Unidades | Archivo |
+|:---:|---|
+| 1 a 5 | [practica-adicionales-01-a-05.pdf](practica/practica-adicionales-01-a-05.pdf) |
+| 6 a 9 | [practica-adicionales-06-a-09.pdf](practica/practica-adicionales-06-a-09.pdf) |
+| 7 | [practica-adicionales-07.pdf](practica/practica-adicionales-07.pdf) |
+| 8 | [practica-adicionales-08.pdf](practica/practica-adicionales-08.pdf) |
 
 ### Exámenes
 
 | Examen | Archivo |
 |---|---|
-| _completar_ | |
+| Final · diciembre 2025 (2° cuat. 2025) | [final-2c-2025-diciembre.pdf](examenes/final-2c-2025-diciembre.pdf) |
 
 ### Material oficial de la cátedra con Python
 
